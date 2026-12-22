@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- batch-2026-12-19 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -10,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="White Fox x Callie Rounds">
 <meta property="og:description" content="Three ideas for White Fox from extreme sports athlete Callie Rounds and her team.">
-<meta property="og:image" content="https://callierounds.com/white-fox/img/og.jpg?v=1210">
+<meta property="og:image" content="https://callierounds.com/white-fox/img/og.jpg?v=1211">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,7 +24,7 @@
 </script>
 <style>
   :root{
-    /* White Fox colours */
+    
     --ink:#120D10; --char:#1E161A; --mid:#9AA3AD; --red:#CF3A84; --amber:#F998C8; --grey:#FFF1F7;
     --mute:rgba(255,255,255,.68); --faint:rgba(255,255,255,.18); --rule:#2B2026;
     --bg:#120D10; --text:#fff; --clay:#F998C8; --cream:#120D10;
@@ -36,11 +35,11 @@
   img,svg{display:block;max-width:100%}
   a{color:inherit}
 
-  /* a faint navy grid behind the type */
+  
   body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
     background-image:linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:25% 100%;background-position:12.5% 0}
 
-  /* fixed top bar: the deck runs from 0% to 100% as you scroll */
+  
   .bar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:22px 32px;font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;pointer-events:none;transition:opacity .3s;text-shadow:0 1px 2px rgba(0,0,0,.25)}
   .bar.off{opacity:0}
   .bar .x{opacity:.6;margin:0 .5em}
@@ -56,19 +55,19 @@
   h1{font-size:clamp(50px,7.4vw,124px)}
   h2{font-size:clamp(36px,5vw,84px)}
   .it{color:#fff;font-weight:800;font-style:normal;position:relative;display:inline-block;padding-right:.06em}
-  /* a thin White Fox red line drawn under the accent words */
+  
   .brush{position:absolute;left:-1%;width:104%;bottom:-.1em;height:.2em;overflow:visible;pointer-events:none;max-width:none}
   .brush path{fill:none;stroke:var(--amber);stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:var(--len,900px);stroke-dashoffset:var(--len,900px);transition:stroke-dashoffset 1.1s cubic-bezier(.5,0,.2,1) .7s}
   .in .brush path,.brush.on path{stroke-dashoffset:0}
   .eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);margin-bottom:26px;font-weight:700}
   .line{font-size:clamp(15px,1.3vw,19px);color:rgba(255,255,255,.84);max-width:520px;margin-top:28px;line-height:1.55}
 
-  /* reveal */
+  
   .r{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
   .in .r,.r.in{opacity:1;transform:none}
   .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
 
-  /* photo slides, as in the Swiss Alps deck: a full-width picture with the words on a plain band below it */
+  
   .shot{display:block;padding:0;min-height:0;background:var(--ink)}
   .frame{position:relative;overflow:hidden;height:64vh;height:64svh;background:#000}
   .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
@@ -84,14 +83,14 @@
   #c2 .frame img{object-position:50% 100%}
   @media (min-width:641px){#c2 .frame{height:min(92svh,56.25vw)}}
 
-  /* 01 hero: full screen, their line in the sky */
+  
   #hero{padding:0;align-items:stretch;background:var(--ink)}
   #hero .frame{position:absolute;inset:0;height:auto}
   #hero .frame img{object-position:70% 25%}
-  /* no cloud veil on this deck (an old city by the river, not a misty peak): the falling maple leaf is the opening nod to the place */
+  
   #hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,0) 55%),linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,0) 42%)}
   #hero .inner{display:flex;flex-direction:column;align-items:flex-start;padding:15vh 32px 0}
-  /* she stands on the right of the picture, so the line keeps to the left edge at every width */
+  
   #hero .inner{max-width:none;margin:0;padding-left:clamp(32px,4vw,64px)}
   #hero h1{text-shadow:0 1px 2px rgba(0,0,0,.2)}
   .tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 16px;margin-bottom:24px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:rgba(10,10,10,.3)}
@@ -102,10 +101,10 @@
   .scrollcue:after{content:"";width:1px;height:44px;background:linear-gradient(180deg,#fff,transparent);animation:cue 1.8s ease-in-out infinite}
   @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
-  /* 02 statement */
+  
   #say h2{font-size:clamp(32px,4.6vw,76px);max-width:1160px;font-weight:300}
 
-  /* 03 who, 04 film */
+  
   .split{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;max-width:680px}
   .stat{border-top:1px solid var(--faint);padding-top:18px}
@@ -122,7 +121,7 @@
   .video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
   .vcap{margin-top:14px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 
-  /* rates */
+  
   .tiers{display:grid;grid-template-columns:repeat(3,1fr);margin-top:54px;border-top:1px solid var(--faint)}
   .tier{padding:30px 30px 6px 0;border-right:1px solid var(--faint);position:relative}
   .tier+.tier{padding-left:30px}
@@ -137,7 +136,7 @@
   .fine{margin-top:30px;font-size:13px;color:var(--mute);max-width:820px}
   .fine+.fine{margin-top:6px}
 
-  /* close */
+  
   #close{background:var(--red);color:var(--ink);flex-direction:column;justify-content:center}
   #close .eyebrow{color:var(--ink)}
   #close h2{max-width:1000px}
@@ -156,7 +155,7 @@
     .real img{object-position:50% 40%}
     .slide:not(#hero){min-height:0}
     #say{min-height:64svh;display:flex}
-    /* hero on a phone: picture on top, their line on the band below, as on the other photo slides */
+    
     #hero{display:block;min-height:0}
     #hero .frame{position:relative;inset:auto;height:62vh;height:62svh}
     #hero .frame img{object-position:76% 30%}
@@ -186,7 +185,7 @@
     .stat>span{font-size:8px;letter-spacing:.06em;margin-top:7px}
     .with{margin-top:20px;font-size:8.5px;letter-spacing:.12em;line-height:1.9}
     .vcap{font-size:9px;letter-spacing:.12em}
-    /* rates stay on one phone screen: each tier is one compact row */
+    
     #rates{padding-top:64px;padding-bottom:44px}
     #rates h2{font-size:32px}
     .tiers{display:block;margin-top:18px}
@@ -207,7 +206,7 @@
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none}.brush path{stroke-dashoffset:0}}
 
-  /* static mode and print: nothing hidden */
+  
   html.st .r{opacity:1;transform:none;transition:none}
   html.st .brush path{stroke-dashoffset:0;transition:none}
   html.st .scrollcue,html.st .frame .cover{display:none!important}
@@ -219,14 +218,14 @@
   .ig{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 18px 10px 14px;border:1px solid var(--amber);border-radius:999px;color:var(--amber);text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.02em;transition:background .3s,color .3s}
   .ig:hover{background:var(--amber);color:var(--ink)}
   @media (max-width:600px){.ig{margin-top:16px;font-size:14px;padding:8px 15px 8px 12px}}
-  /* close screen: deck background, no bright band (Callie, 11 Dec) */
+  
   #close{background:var(--ink)!important;color:#fff!important}#close .eyebrow{color:var(--amber)!important}#close .brush path{stroke:var(--amber)!important}#close .sign a.btn{background:var(--grey)!important;color:var(--ink)!important}.bar.onred{color:#fff!important}.bar.onred .pct i{background:var(--amber)!important}
-  /* full pictures at every width: frame follows the 3:2 render, never crops it (Callie, 11 Dec) */
+  
   .shot .frame{height:min(66.667vw,88vh)!important;height:min(66.667vw,88svh)!important}
   html.st .shot .frame{height:min(66.667vw,88svh)!important}
-  /* tighter rhythm between the statement, intro and team sections (no screen-tall empty gaps) */
+  
   @media (min-width:901px){#say{min-height:70vh;min-height:70svh;padding:110px 32px 40px}#who{min-height:0;padding:60px 32px 100px}#proof{min-height:0;padding:100px 32px}}
-  /* the scroll icon: the product. Motion follows Kyle's decks: see the script. */
+  
   #llayer{position:fixed;inset:0;z-index:30;overflow:hidden;pointer-events:none}
   #leaf{position:absolute;left:0;top:0;width:120px;height:120px;margin:-60px 0 0 -60px;opacity:0;will-change:transform,opacity}
   #leaf .bank{position:absolute;inset:0;will-change:transform;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
@@ -237,21 +236,21 @@
   #fslot.on{opacity:1}
   #fslot b{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px}
   @media (min-width:900px){#close h2,#close .note{max-width:min(1000px,calc(100% - 340px))}}
-  @media (max-width:899px){#llayer{display:none}#fslot{position:relative;right:auto;top:auto;margin:30px 0 0 -30px;width:150px;height:110px;opacity:1;background:url(img/icon.png?v=1210) center/80px auto no-repeat}#fslot b{display:none}}
+  @media (max-width:899px){#llayer{display:none}#fslot{position:relative;right:auto;top:auto;margin:30px 0 0 -30px;width:150px;height:110px;opacity:1;background:url(img/icon.png?v=1211) center/80px auto no-repeat}#fslot b{display:none}}
   html.st #llayer{display:none}
-  html.st #fslot{opacity:1;background:url(img/icon.png?v=1210) center/110px auto no-repeat}
+  html.st #fslot{opacity:1;background:url(img/icon.png?v=1211) center/110px auto no-repeat}
   @media (max-width:899px){html.st #fslot{background-size:80px auto}}
-  /* Kyle's lane: on desktop the content stops short of the icon's own column, so it never covers words or photos */
+  
   #lhome{display:block;width:110px;height:110px;margin:18px 0 0 6px;pointer-events:none}
   #snowfx{position:fixed;inset:0;z-index:31;pointer-events:none}
   @media (min-width:900px){
     .slide:not(#hero) .inner{max-width:min(1280px,calc(100% - 2*var(--laneF,0px)))}
-    .slide.shot{z-index:auto}.bar{z-index:41}#work{z-index:31} /* photos are full-bleed and the product slips BEHIND them */
+    .slide.shot{z-index:auto}.bar{z-index:41}#work{z-index:31} 
     .shot .frame{z-index:40}
   }
   @media (max-width:899px){#lhome{display:none}#snowfx{display:none}}
   .iglink{color:inherit;text-decoration:underline;text-underline-offset:3px}
-  /* placeholder boxes (to be replaced, 14 Dec) */
+  
   .ph{border:2px dashed var(--red);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:800;letter-spacing:.24em;font-size:13px;color:var(--red);padding:24px}
   .ph span{display:block;margin-top:10px;font-weight:500;letter-spacing:.02em;font-size:15px;color:var(--mute)}
   #partner .ph{aspect-ratio:auto;min-height:280px}
@@ -277,12 +276,12 @@
     .tier li{display:block;border:0;padding:3px 0 3px 12px;position:relative;font-size:12px;color:rgba(255,255,255,.8)}
     .tier li:before{content:"";position:absolute;left:0;top:.75em;width:5px;height:5px;border-radius:50%;background:var(--red);opacity:.8}
   }
-  /* headline stays clear of her in the first photo */
+  
   @media (min-width:901px){#hero h1{font-size:clamp(46px,5.6vw,100px);max-width:52vw}}
   .words .line{text-wrap:pretty}
   @media (min-width:901px){#c1 .frame img{object-position:50% 55%!important}#c2 .frame img{object-position:50% 20%!important}#c3 .frame img{object-position:50% 42%!important}html #c1 .frame,html.st #c1 .frame{height:min(66.667vw,98svh)!important}html #c2 .frame,html.st #c2 .frame{height:min(66.667vw,98svh)!important}html #c3 .frame,html.st #c3 .frame{height:min(66.667vw,98svh)!important}}
   @media (max-width:640px){#hero h1{font-size:10.6vw!important}}
-  /* White Fox */
+  
   .wfl{height:.82em;width:auto;display:inline-block;vertical-align:-.04em}
   .tier .p{font-size:clamp(20px,1.75vw,28px);font-weight:400;letter-spacing:-.02em;line-height:1.2;color:var(--mute)}
   .tiers{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -328,15 +327,14 @@
 .w3-arrow path{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}.w3a-s{stroke-width:5;stroke-dasharray:520;stroke-dashoffset:calc(520 - var(--d,0)*520)}.w3a-h{stroke-width:5;stroke-dasharray:120;stroke-dashoffset:calc(120 - var(--e,0)*120)}
 @media(max-width:900px){.w3-arrow{margin-left:24px;height:min(22vh,180px)}.w3-h .wc{font-size:12vw}}#work{overflow:clip!important;align-items:stretch}</style><style>
 </style>
-<style>/* phone portrait beside her name (Callie 18 Dec) */
+<style>
 @media(max-width:900px){#who .inner.split{position:relative}#who .real.r{position:absolute!important;top:-6px;right:0;width:108px;max-width:none;margin:0}#who .real img{width:100%;height:130px;object-fit:cover;object-position:50% 22%;border-radius:4px}#who h2{padding-right:128px}#who .ig{max-width:calc(100% - 128px)}}</style></head>
 <body>
-<canvas id="snowfx" aria-hidden="true"></canvas><div id="llayer" aria-hidden="true"><div id="leaf"><div class="bank"><img src="img/icon.png?v=1210" alt=""></div></div></div>
+<canvas id="snowfx" aria-hidden="true"></canvas><div id="llayer" aria-hidden="true"><div id="leaf"><div class="bank"><img src="img/icon.png?v=1211" alt=""></div></div></div>
 <div class="bar"><span><svg class="wfl" viewBox="0 0 585.91 62.53" fill="currentColor" role="img" aria-label="White Fox"> <g id="Layer_2" data-name="Layer 2"> <g id="Layer_1-2" data-name="Layer 1"> <g> <path class="cls-1" d="M81.18,1H75.34a.7.7,0,0,0-.65.46L64,32.52c-.88,2.54-1.74,5.12-2.61,7.75-.64,1.94-1.26,3.89-1.84,5.8-1.28-4.56-2.73-9.11-4.3-13.55L44.6,1.47A.7.7,0,0,0,44,1H38.47a.68.68,0,0,0-.64.46L27.15,32.52q-1.3,3.7-2.56,7.61C24,42,23.38,44,22.8,46c-.55-2-1.15-4-1.79-5.94-.87-2.6-1.73-5.1-2.6-7.51L7.64,1.47A.7.7,0,0,0,7,1H.68a.66.66,0,0,0-.55.29A.67.67,0,0,0,0,1.91L20.84,62a.68.68,0,0,0,.64.46h1.95a.68.68,0,0,0,.64-.47l11.8-34.48q1.4-4.08,2.74-8.21,1.1-3.35,2.27-7.21c.79,2.58,1.56,5,2.28,7.21q1.35,4.13,2.75,8.22L57.79,62a.69.69,0,0,0,.65.46h1.85a.7.7,0,0,0,.65-.46L81.83,1.92A.69.69,0,0,0,81.18,1Z"/> <path class="cls-1" d="M157,1h-6.22a.69.69,0,0,0-.69.68v26H117.48v-26a.69.69,0,0,0-.69-.68h-6.22a.69.69,0,0,0-.68.68V60.83a.69.69,0,0,0,.68.68h6.22a.69.69,0,0,0,.69-.68V34.44h32.61V60.83a.69.69,0,0,0,.69.68H157a.69.69,0,0,0,.68-.68V1.69A.69.69,0,0,0,157,1Z"/> <rect class="cls-1" x="191.18" y="1.01" width="7.59" height="60.5" rx="0.68"/> <path class="cls-1" d="M274.18,1h-47a.69.69,0,0,0-.69.68V7.07a.69.69,0,0,0,.69.68h19.65V60.83a.68.68,0,0,0,.68.68h6.22a.68.68,0,0,0,.68-.68V7.75h19.75a.68.68,0,0,0,.68-.68V1.69A.68.68,0,0,0,274.18,1Z"/> <path class="cls-1" d="M335.81,54.77h-27.2V34.44h22.1a.68.68,0,0,0,.69-.68V28.39a.68.68,0,0,0-.69-.68h-22.1v-20h27.2a.69.69,0,0,0,.69-.68V1.69a.69.69,0,0,0-.69-.68h-34.1a.68.68,0,0,0-.68.68V60.83a.68.68,0,0,0,.68.68h34.1a.69.69,0,0,0,.69-.68V55.45A.69.69,0,0,0,335.81,54.77Z"/> <path class="cls-1" d="M431.31,1H397.2a.69.69,0,0,0-.68.68V60.83a.69.69,0,0,0,.68.68h6.23a.69.69,0,0,0,.68-.68V34.44h22.1a.68.68,0,0,0,.68-.68V28.39a.68.68,0,0,0-.68-.68h-22.1v-20h27.2a.69.69,0,0,0,.68-.68V1.69A.69.69,0,0,0,431.31,1Z"/> <path class="cls-1" d="M507.66,8.56a31,31,0,0,0-10.12-6.34,33.49,33.49,0,0,0-24,0,30.76,30.76,0,0,0-10.11,6.35,31.17,31.17,0,0,0-7,9.85,30.63,30.63,0,0,0-2.61,12.75A30.71,30.71,0,0,0,463.45,54a30.76,30.76,0,0,0,10.11,6.35,33.35,33.35,0,0,0,24,0,30.7,30.7,0,0,0,19.71-29.13,30.47,30.47,0,0,0-2.62-12.75A31.46,31.46,0,0,0,507.66,8.56Zm1.91,22.61a25,25,0,0,1-2,10.11,23.71,23.71,0,0,1-5.32,7.7,24.24,24.24,0,0,1-25.83,5,23.6,23.6,0,0,1-7.63-5,24.18,24.18,0,0,1-5.28-7.71,24.8,24.8,0,0,1-2-10.1,25,25,0,0,1,2-10.07,23.59,23.59,0,0,1,5.28-7.7,24.3,24.3,0,0,1,25.78-4.92,24.62,24.62,0,0,1,7.68,4.92,23.29,23.29,0,0,1,5.32,7.7A25,25,0,0,1,509.57,31.17Z"/> <path class="cls-1" d="M566.91,30.33l18-28.27a.68.68,0,0,0-.58-1h-6.68a.68.68,0,0,0-.58.32L566.72,17.47c-.73,1.24-1.54,2.56-2.41,4-.66,1.09-1.27,2.15-1.83,3.16-.55-1-1.17-2.07-1.83-3.16-.87-1.42-1.67-2.74-2.42-4L548.11,1.33a.68.68,0,0,0-.58-.32h-7.15a.69.69,0,0,0-.59.35.66.66,0,0,0,0,.69l18,28.65L538.88,60.46a.66.66,0,0,0,0,.7.67.67,0,0,0,.59.35h6.69a.67.67,0,0,0,.57-.32l10.88-17.07c.74-1.23,1.57-2.59,2.5-4.06.75-1.2,1.46-2.41,2.13-3.6.69,1.19,1.37,2.36,2,3.53.83,1.44,1.7,2.84,2.57,4.14l10.68,17.06a.67.67,0,0,0,.57.32h7.15a.7.7,0,0,0,.6-.35.68.68,0,0,0,0-.69Z"/> </g> </g> </g> </svg><span class="x">×</span>Callie Rounds</span><span class="pct"><i></i><span id="pctv">0%</span></span></div>
 
-<!-- 01 hero -->
 <section class="slide" id="hero">
-  <div class="frame"><img src="img/hero.jpg?v=1210" alt="Callie in the open door of a helicopter at sunrise in a white top and gray White Fox sweatpants" fetchpriority="high"><div class="shade"></div></div>
+  <div class="frame"><img src="img/hero.jpg?v=1211" alt="Callie in the open door of a helicopter at sunrise in a white top and gray White Fox sweatpants" fetchpriority="high"><div class="shade"></div></div>
   <div class="inner">
     <div class="tag fx"><i></i>A collaboration proposal for White Fox</div>
     <h1><span class="splitw">The next</span><br><span class="it">drop.</span></h1>
@@ -345,14 +343,12 @@
   <div class="scrollcue">Scroll</div>
 </section>
 
-<!-- 02 statement -->
 <section class="slide" id="say">
   <div class="inner">
     <h2><span class="splitw">Every White Fox collection gets a drop.</span> <span class="it">I'd love to give one 13,000 feet.</span></h2>
   </div>
 </section>
 
-<!-- 03 who (the one real photo) -->
 <section class="slide" id="who">
   <div class="inner split">
     <div>
@@ -371,12 +367,10 @@
   </div>
 </section>
 
-<!-- 04 past work -->
 <section class="slide" id="work"><div class="w3-pin"><div class="w3-stage"><div class="w3-track">
 <div class="w3-s w3-t"><div class="wpast">Past<br>work</div></div><div class="w3-s"><figure class="wf "><div class="wf-m"><video data-amb data-src="https://callierounds.com/toyota/media/jordan.mp4" poster="https://callierounds.com/toyota/media/jordan.jpg" muted loop playsinline preload="none"></video></div><figcaption class="wf-cap"><b>Tourism Board of Jordan</b><span>Brand film</span><button class="v2-play2" data-open="https://callierounds.com/toyota/media/jordan.mp4" data-poster="https://callierounds.com/toyota/media/jordan.jpg" data-title="Tourism Board of Jordan" data-link="https://www.youtube.com/watch?v=NLkqJbgr8SA"><span class="pw-play"></span><span>Play</span></button></figcaption></figure></div><div class="w3-s"><figure class="wf "><div class="wf-m"><video data-amb data-src="https://callierounds.com/turkish-airlines/media/x5b.mp4" poster="https://callierounds.com/turkish-airlines/media/x5b.jpg" muted loop playsinline preload="none"></video></div><figcaption class="wf-cap"><b>Insta360 X5</b><span>Global launch film</span><button class="v2-play2" data-open="https://callierounds.com/turkish-airlines/media/x5b.mp4" data-poster="https://callierounds.com/turkish-airlines/media/x5b.jpg" data-title="Insta360 X5" data-link="https://www.youtube.com/watch?v=jVBkveEChrw"><span class="pw-play"></span><span>Play</span></button></figcaption></figure></div><div class="w3-s w3-h"><h2 class="wc"><span><i>Campaigns from</i></span><span><i>around the world</i><sup>6</sup></span></h2><svg class="w3-arrow" viewBox="0 0 260 420" aria-hidden="true"><path class="w3a-s" d="M40 6 C 30 70, 52 140, 104 196 C 150 246, 176 300, 168 396"/><path class="w3a-h" d="M136 360 C 150 376, 160 390, 168 404 C 178 386, 192 372, 210 360"/></svg></div></div></div></div>
 <div class="w3-after"><div class="v6-list"><div class="v4-head"><span>Where</span><span>Brand</span><span>Instagram</span></div><ol class="v4-list"><li class="v4-row" data-o="v" data-full="https://callierounds.com/toyota/media/Dg0foZJN0ew.mp4" data-loop="https://callierounds.com/toyota/media/Dg0foZJN0ew-loop.mp4" data-poster="https://callierounds.com/toyota/media/Dg0foZJN0ew-hq.jpg" data-link="https://www.instagram.com/reel/Dg0foZJN0ew/" data-title="Roamless eSIM, Cape Town, South Africa" tabindex="0"><span class="n">01</span><b>Cape Town, South Africa</b><span class="pl">Roamless eSIM</span><span class="vw">Just launched</span><span class="go">Play</span><div class="v4-mob"><div class="pw-card " role="button" tabindex="0" aria-label="Play video"><video data-src="https://callierounds.com/toyota/media/Dg0foZJN0ew.mp4" playsinline preload="none"></video><img src="https://callierounds.com/toyota/media/Dg0foZJN0ew-hq.jpg" alt="" loading="lazy"><span class="pw-play"></span></div></div></li><li class="v4-row" data-o="v" data-full="https://callierounds.com/toyota/media/DY2DdquhTQr.mp4" data-loop="https://callierounds.com/toyota/media/DY2DdquhTQr-loop.mp4" data-poster="https://callierounds.com/toyota/media/DY2DdquhTQr-hq.jpg" data-link="https://www.instagram.com/reel/DY2DdquhTQr/" data-title="Fanatics Collect, Everest, Nepal" tabindex="0"><span class="n">02</span><b>Everest, Nepal</b><span class="pl">Fanatics Collect</span><span class="vw">2.5M views</span><span class="go">Play</span><div class="v4-mob"><div class="pw-card " role="button" tabindex="0" aria-label="Play video"><video data-src="https://callierounds.com/toyota/media/DY2DdquhTQr.mp4" playsinline preload="none"></video><img src="https://callierounds.com/toyota/media/DY2DdquhTQr-hq.jpg" alt="" loading="lazy"><span class="pw-play"></span></div></div></li><li class="v4-row" data-o="v" data-full="https://callierounds.com/toyota/media/DJHgYgyq8-f.mp4" data-loop="https://callierounds.com/toyota/media/DJHgYgyq8-f-loop.mp4" data-poster="https://callierounds.com/toyota/media/DJHgYgyq8-f-hq.jpg" data-link="https://www.instagram.com/reel/DJHgYgyq8-f/" data-title="Insta360 X5, Tignes, France" tabindex="0"><span class="n">03</span><b>Tignes, France</b><span class="pl">Insta360 X5</span><span class="vw">917K views</span><span class="go">Play</span><div class="v4-mob"><div class="pw-card " role="button" tabindex="0" aria-label="Play video"><video data-src="https://callierounds.com/toyota/media/DJHgYgyq8-f.mp4" playsinline preload="none"></video><img src="https://callierounds.com/toyota/media/DJHgYgyq8-f-hq.jpg" alt="" loading="lazy"><span class="pw-play"></span></div></div></li><li class="v4-row" data-o="v" data-full="https://callierounds.com/toyota/media/DYQCYeyBk_n.mp4" data-loop="https://callierounds.com/toyota/media/DYQCYeyBk_n-loop.mp4" data-poster="https://callierounds.com/toyota/media/DYQCYeyBk_n-hq.jpg" data-link="https://www.instagram.com/reel/DYQCYeyBk_n/" data-title="DJI, The Bahamas" tabindex="0"><span class="n">04</span><b>The Bahamas</b><span class="pl">DJI</span><span class="vw">2.2M views</span><span class="go">Play</span><div class="v4-mob"><div class="pw-card " role="button" tabindex="0" aria-label="Play video"><video data-src="https://callierounds.com/toyota/media/DYQCYeyBk_n.mp4" playsinline preload="none"></video><img src="https://callierounds.com/toyota/media/DYQCYeyBk_n-hq.jpg" alt="" loading="lazy"><span class="pw-play"></span></div></div></li><li class="v4-row" data-o="v" data-full="https://callierounds.com/toyota/media/Da71or-R6tS.mp4" data-loop="https://callierounds.com/toyota/media/Da71or-R6tS-loop.mp4" data-poster="https://callierounds.com/toyota/media/Da71or-R6tS-hq.jpg" data-link="https://www.instagram.com/reel/Da71or-R6tS/" data-title="Osmo 360, Boituva, Brazil" tabindex="0"><span class="n">05</span><b>Boituva, Brazil</b><span class="pl">Osmo 360</span><span class="vw">2.0M views</span><span class="go">Play</span><div class="v4-mob"><div class="pw-card " role="button" tabindex="0" aria-label="Play video"><video data-src="https://callierounds.com/toyota/media/Da71or-R6tS.mp4" playsinline preload="none"></video><img src="https://callierounds.com/toyota/media/Da71or-R6tS-hq.jpg" alt="" loading="lazy"><span class="pw-play"></span></div></div></li><li class="v4-row" data-o="v" data-full="https://callierounds.com/toyota/media/DPeMnV5im21.mp4" data-loop="https://callierounds.com/toyota/media/DPeMnV5im21-loop.mp4" data-poster="https://callierounds.com/toyota/media/DPeMnV5im21-hq.jpg" data-link="https://www.instagram.com/reel/DPeMnV5im21/" data-title="Alpacas of Montana, Canadian Rockies" tabindex="0"><span class="n">06</span><b>Canadian Rockies</b><span class="pl">Alpacas of Montana</span><span class="vw">820K views</span><span class="go">Play</span><div class="v4-mob"><div class="pw-card " role="button" tabindex="0" aria-label="Play video"><video data-src="https://callierounds.com/toyota/media/DPeMnV5im21.mp4" playsinline preload="none"></video><img src="https://callierounds.com/toyota/media/DPeMnV5im21-hq.jpg" alt="" loading="lazy"><span class="pw-play"></span></div></div></li></ol></div><div class="v4-float" aria-hidden="true"><img alt=""><video muted loop playsinline></video></div></div><div class="wbridge"><h2 class="wb"><span class="wbw">Now</span> <span class="wbw">I</span> <span class="wbw">want</span> <span class="wbw">to</span> <span class="wbw">bring</span> <span class="wbw">this</span> <span class="wbw">to</span> <span class="wbw wbs">WHITE FOX.<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M3 14 C 80 4, 200 4, 297 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span></h2></div></section>
 
-<!-- 05 to 07 three ideas -->
 
 <section class="slide shot" id="c1">
   <div class="words">
@@ -384,7 +378,7 @@
     <h2 class="r d1">A sleepover <span class="it">in the sky.</span></h2>
     <p class="line r d2">A hot air balloon goes up at sunrise, filled with me and my friends in matching White Fox sets, filmed by drone and cameras on board. Then it takes a twist, as I take a rope swing off the balloon over California's rolling hills and straight into a skydive.</p>
   </div>
-  <div class="frame"><img src="img/c1.jpg?v=1210" alt="Callie on the edge of a hot air balloon basket with friends, all in matching pink White Fox sets" loading="lazy"><div class="cover"></div></div>
+  <div class="frame"><img src="img/c1.jpg?v=1211" alt="Callie on the edge of a hot air balloon basket with friends, all in matching pink White Fox sets" loading="lazy"><div class="cover"></div></div>
 </section>
 
 <section class="slide shot" id="c2">
@@ -393,7 +387,7 @@
     <h2 class="r d1">Out of <span class="it">a helicopter.</span></h2>
     <p class="line r d2">Sitting in the door of a helicopter at sunset in my favorite White Fox hoodie, with my feet hanging over the edge. Leaning forward, letting go and falling toward the mountains with my hair everywhere.</p>
   </div>
-  <div class="frame"><img src="img/c2.jpg?v=1210" alt="Callie in freefall under a helicopter in a leopard White Fox hoodie" loading="lazy"><div class="cover"></div></div>
+  <div class="frame"><img src="img/c2.jpg?v=1211" alt="Callie in freefall under a helicopter in a leopard White Fox hoodie" loading="lazy"><div class="cover"></div></div>
 </section>
 
 <section class="slide shot" id="c3">
@@ -402,10 +396,9 @@
     <h2 class="r d1">Coffee on <span class="it">a mountaintop.</span></h2>
     <p class="line r d2">Landing a helicopter on a snowy summit in Switzerland or Iceland, somewhere with a crazy view in every direction. Having my coffee up there in my favorite White Fox knit set, then cutting to me hanging off the helicopter and dropping over the snowy mountains.</p>
   </div>
-  <div class="frame"><img src="img/c3.jpg?v=1210" alt="Callie with a coffee beside a helicopter on a snowy summit in a chocolate White Fox knit set" loading="lazy"><div class="cover"></div></div>
+  <div class="frame"><img src="img/c3.jpg?v=1211" alt="Callie with a coffee beside a helicopter on a snowy summit in a chocolate White Fox knit set" loading="lazy"><div class="cover"></div></div>
 </section>
 
-<!-- 08 rates -->
 <section class="slide" id="rates">
   <div class="inner">
     <div class="eyebrow r">Working together</div>
@@ -430,7 +423,6 @@
   </div>
 </section>
 
-<!-- 09 close -->
 <section class="slide" id="close">
   <div class="inner">
     <div class="eyebrow r">Next step</div>
